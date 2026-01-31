@@ -11,7 +11,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/directory")
-@CrossOrigin
+@CrossOrigin(origins = "*", allowedHeaders = "*")
 public class DirectoryController {
 
     @GetMapping("/logs")

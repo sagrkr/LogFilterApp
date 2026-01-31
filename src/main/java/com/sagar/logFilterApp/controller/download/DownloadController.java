@@ -20,7 +20,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/download")
 @RequiredArgsConstructor
-@CrossOrigin
+@CrossOrigin(origins = "*", allowedHeaders = "*")
 public class DownloadController { // 2. Added the missing class declaration
     private final DownloadService downloadService;
 

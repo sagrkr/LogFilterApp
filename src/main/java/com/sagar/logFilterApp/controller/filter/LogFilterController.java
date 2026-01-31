@@ -11,7 +11,7 @@ import java.util.*;
 @RestController
 @RequestMapping("/filter")
 @RequiredArgsConstructor
-@CrossOrigin
+@CrossOrigin(origins = "*", allowedHeaders = "*")
 public class LogFilterController {
 
     private final LogFilterService logFilterService;
